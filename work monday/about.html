@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduLearn - Online Study Courses</title>
+  <link rel="stylesheet" href="style.css">
+ <style> * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: #fff;
+    color: #333;
+  }
+  
+  /* HEADER */
+  header {
+    background: #fff;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+  }
+  
+  header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #f9b233;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+  }
+  
+  nav ul li {
+    margin: 0 15px;
+  }
+  
+  nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+  }
+  
+  nav ul li a.active {
+    border-bottom: 2px solid #f9b233;
+  }
+  
+  .btn {
+    background: #000;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+  }
+  
+  /* HERO */
+  .hero {
+    background: #ffab02;
+    text-align: center;
+    padding: 50px 5%;
+  }
+  
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero p {
+    max-width: 700px;
+    margin: 10px auto 30px;
+  }
+  
+  .hero-images {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+  
+  .hero-images img {
+    border-radius: 10px;
+    width: 200px;
+    height: auto;
+  }
+  
+  /* SECTIONS */
+  .section-light {
+    padding: 50px 5%;
+    background: #fff;
+  }
+  
+  .two-columns {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  
+  /* VIDEO SECTION */
+  .section-video {
+    padding: 50px 5%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    align-items: center;
+  }
+  
+  .video-container img {
+    width: 100%;
+    border-radius: 10px;
+  }
+  
+  .video-text blockquote {
+    margin-top: 15px;
+    padding: 10px;
+    border-left: 4px solid #5c564c;
+    background: #fdf4e3;
+  }
+  
+  /* FEATURES */
+  .features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+  }
+  
+  .feature {
+    flex: 1 1 250px;
+    background: #fdf4e3;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+  }
+  
+  .feature .icon {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+  
+  /* FOOTER */
+  footer {
+    background: #000;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+  }
+  
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    nav ul {
+      display: none;
+    }
+  }</style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">📚 Quizbit</div>
+    <nav>
+      <ul>
+        <li><a href="dashboard.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        
+        <li><a href="quiz.html">quiz</a></li>
+      </ul>
+    </nav>
+    <a href="registration.html" class="btn">Join Now</a>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>About Us</h1>
+    <p>Quizbit is your one-stop platform for mastering skills at your own pace. 
+       From coding to business, design to marketing, we provide world-class training 
+       from expert instructors to help you achieve your learning goals.</p>
+    <div class="hero-images">
+      <img src="img1.jpg" alt="Students learning">
+      <img src="img2.png" alt="Teacher giving lecture">
+      <img src="img3.jpg" alt="Group discussion">
+      <img src="img4.jpg" alt="Online meeting">
+    </div>
+  </section>
+
+  <!-- SECTION 1 -->
+  <section class="section-light">
+    <h2>We make sure your learning journey is smooth and effective</h2>
+    <div class="two-columns">
+      <p>Our courses are carefully structured to provide step-by-step learning. 
+         Whether you are a beginner or looking to advance your skills, we ensure 
+         that each lesson builds on the previous one. With practical examples, 
+         quizzes, and real-world projects, you won’t just learn — you’ll master your craft.</p>
+
+      <p>We use the latest technology to deliver an engaging online classroom experience. 
+         Our platform is accessible from anywhere in the world, with lifetime access 
+         to purchased courses so you can revisit lessons whenever you need to refresh your knowledge.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 2 -->
+  <section class="section-video">
+    <div class="video-container">
+      <img src="abo.webp" alt="Video Preview">
+    </div>
+    <div class="video-text">
+      <h2>Empowering learners worldwide</h2>
+      <p>We believe education is the key to unlocking potential. That’s why we make 
+         high-quality learning affordable and accessible to everyone, everywhere. 
+         Join our global community of thousands of learners and take your skills to the next level.</p>
+      <blockquote>Quizbit helped me switch careers and land my dream job. The courses are detailed, practical, and fun to follow." – Jane Doe, Web Developer</blockquote>
+    </div>
+  </section>
+
+  <!-- SECTION 3 -->
+  <section class="section-light">
+    <h2>Why Learn With Us?</h2>
+    <p>We’ve helped over 50,000 students achieve their goals through interactive lessons, 
+       hands-on projects, and personalized feedback from industry experts.</p>
+
+    <div class="features">
+      <div class="feature">
+        <div class="icon">👩‍🏫</div>
+        <h3>Expert Instructors</h3>
+        <p>Learn from top professionals with real-world experience and proven teaching skills.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">🎯</div>
+        <h3>Targeted Learning</h3>
+        <p>Our courses are designed to focus on exactly what you need — no fluff, just skills.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">✅</div>
+        <h3>Guaranteed Results</h3>
+        <p>Complete our programs and see measurable improvement in your skills and confidence.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Quizbit. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

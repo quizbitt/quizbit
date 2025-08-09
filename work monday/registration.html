@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register - Quizbit</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', sans-serif;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* Background Image with Blur */
+    .background {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: url('1.webp') no-repeat center center/cover;
+        filter: blur(8px) brightness(0.6);
+        z-index: -1;
+    }
+
+    /* Registration Box */
+    .register-container {
+        background: rgba(255, 255, 255, 0.1);
+        padding: 40px;
+        border-radius: 20px;
+        backdrop-filter: blur(15px);
+        width: 350px;
+        box-shadow: 0 0 30px rgba(0,0,0,0.3);
+        color: white;
+    }
+
+    .register-container h2 {
+        text-align: center;
+        margin-bottom: 30px;
+        font-weight: bold;
+    }
+
+    .input-group {
+        display: flex;
+        align-items: center;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 30px;
+        padding: 10px 15px;
+        margin-bottom: 20px;
+    }
+
+    .input-group img {
+        width: 20px;
+        margin-right: 10px;
+    }
+
+    .input-group input {
+        background: none;
+        border: none;
+        outline: none;
+        flex: 1;
+        color: white;
+        font-size: 16px;
+    }
+
+    .btn {
+        background: rgba(255, 255, 255, 0.3);
+        border: none;
+        border-radius: 30px;
+        padding: 12px;
+        width: 100%;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: rgba(255, 255, 255, 0.5);
+    }
+
+    .options {
+        text-align: center;
+        font-size: 14px;
+        margin-top: 15px;
+    }
+
+    .options a {
+        color: #ddd;
+        text-decoration: none;
+    }
+
+    .options a:hover {
+        text-decoration: underline;
+    }
+     /* Footer */
+     footer {
+      background: #222;
+      color: white;
+      padding: 30px 50px;
+      text-align: center;
+    }
+
+    footer p {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #aaa;
+    }
+</style>
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="register-container">
+    <h2>Register</h2>
+    
+    <div class="input-group">
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/user.png" alt="Name">
+        <input type="text" placeholder="Full Name" id="name">
+    </div>
+
+    <div class="input-group">
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/email.png" alt="Email">
+        <input type="email" placeholder="Email ID" id="email">
+    </div>
+
+    <div class="input-group">
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/lock.png" alt="Password">
+        <input type="password" placeholder="Password" id="password">
+    </div>
+
+    <div class="input-group">
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/lock.png" alt="Confirm Password">
+        <input type="password" placeholder="Confirm Password" id="confirmPassword">
+    </div>
+
+    <button class="btn" onclick="register()">Register</button>
+
+    <div class="options">
+        Already have an account? <a href="authentication.html">Login</a>
+    </div>
+</div>
+<!-- Footer -->
+<footer>
+    <h3>EduLearn</h3>
+    <p>Bringing quality education to everyone, everywhere.</p>
+    <p>Contact us: info@edulearn.com | +233 555 123 456</p>
+    <p>&copy; 2025 EduLearn. All rights reserved.</p>
+  </footer>
+
+<script>
+function register() {
+    let name = document.getElementById('name').value.trim();
+    let email = document.getElementById('email').value.trim();
+    let password = document.getElementById('password').value;
+    let confirmPassword = document.getElementById('confirmPassword').value;
+
+    if (!name || !email || !password || !confirmPassword) {
+        alert("Please fill in all fields.");
+        return;
+    }
+
+    if (password !== confirmPassword) {
+       
+        return;
+    }
+
+    // Save to localStorage for demo purposes
+    localStorage.setItem("userName", name);
+    localStorage.setItem("userEmail", email);
+    localStorage.setItem("userPassword", password);
+
+    
+    window.location.href = "dashboard.html";
+}
+</script>
+
+</body>
+</html>
